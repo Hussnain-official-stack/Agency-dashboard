@@ -1,0 +1,10 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^app/      - [F,L]
+    RewriteRule ^database/ - [F,L]
+    RewriteRule ^vendor/   - [F,L]
+</IfModule>
+<FilesMatch "\.(env|sql|log|lock|json|md)$">
+    Order deny,allow
+    Deny from all
+</FilesMatch>

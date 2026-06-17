@@ -1,0 +1,14 @@
+{
+    "name": "agency/saas-dashboard",
+    "description": "Digital Agency SaaS Dashboard",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "phpmailer/phpmailer": "^6.9",
+        "tecnickcom/tcpdf": "^6.7"
+    },
+    "autoload": {
+        "psr-4": { "App\\": "app/" }
+    },
+    "config": { "optimize-autoloader": true }
+}
